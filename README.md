@@ -1,3 +1,4 @@
+HEAD
 # ISTE Student Chapter Website
 
 Frontend for the ISTE student chapter website.
@@ -14,3 +15,6 @@ Frontend for the ISTE student chapter website.
 - Team section
 - Gallery with lightbox
 - Contact form
+
+# ISTE-Website
+b9f4ce80d1fcbada2a7aa7483b002433207c4901
