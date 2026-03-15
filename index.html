@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ISTE Club</title>
+<link rel="icon" type="image/png" href="favicon.png">
+
+<!-- Tailwind -->
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio"></script>
+
+<!-- Particles -->
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<!-- Styles -->
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<style>
+body{
+font-family:'Poppins',sans-serif;
+}
+</style>
+
+</head>
+
+<body class="bg-gray-100">
+
+<!-- ========================= -->
+
+<!-- INTRO SCREEN -->
+
+<!-- ========================= -->
+
+<div id="introScreen" class="fixed inset-0 bg-black flex items-center justify-center z-50">
+
+<div id="introParticles" class="absolute inset-0"></div>
+
+<div class="text-center relative z-10">
+
+<h1 class="text-5xl md:text-6xl font-bold mb-6 gradient-text glow-title">
+ISTE Student Chapter
+</h1>
+
+<p class="text-lg text-gray-300 mb-10">
+Innovate • Build • Learn
+</p>
+
+<button onclick="enterSite()"
+class="px-8 py-3 bg-blue-600 rounded-lg hover:bg-blue-500 hover:scale-105 transition">
+Enter Site </button>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+
+<!-- NAVBAR -->
+
+<!-- ========================= -->
+
+<nav id="navbar"
+class="text-white py-3 px-6 fixed w-full top-0 z-50 transition-all duration-300">
+<!-- navbar particles -->
+
+<div id="navParticles" class="absolute inset-0 opacity-30"></div>
+
+<div class="max-w-6xl mx-auto flex justify-between items-center relative z-10">
+
+<!-- Logo -->
+
+<h1 class="text-xl font-bold">ISTE</h1>
+
+<!-- Mobile Button -->
+
+<button id="menu-btn" class="md:hidden text-2xl">
+☰
+</button>
+
+<!-- Navigation Links -->
+
+<ul id="menu"
+class="hidden flex-col items-center space-y-6 py-6 absolute top-16 left-0 w-full bg-blue-900 md:flex md:flex-row md:space-y-0 md:space-x-6 md:static md:w-auto md:bg-transparent">
+
+<li><a href="#about" class="hover:text-orange-400">About</a></li>
+<li><a href="#events" class="hover:text-orange-400">Events</a></li>
+<li><a href="#team" class="hover:text-orange-400">Team</a></li>
+<li><a href="#gallery" class="hover:text-orange-400">Gallery</a></li>
+<li><a href="#contact" class="hover:text-orange-400">Contact</a></li>
+
+</ul>
+
+</div>
+
+</nav>
+
+
+<!-- ========================= -->
+
+<!-- HERO -->
+
+<!-- ========================= -->
+
+<section class="hero-bg text-white pt-40 pb-32 relative" id="heroSection">
+<div id="particles-js" class="absolute inset-0"></div>
+
+<div class="max-w-6xl mx-auto text-center relative z-10">
+
+<h1 id="heroTitle" class="text-5xl font-bold mb-6 gradient-text">
+    Indian Society for Technical Education
+</h1>
+
+<p class="text-xl mb-8">
+Innovate • Build • Learn
+</p>
+
+<div class="space-x-4 mt-6">
+
+<button class="bg-orange-500 px-6 py-3 rounded-lg hover:bg-orange-600 hover:scale-105 transition">
+Join Us
+</button>
+
+<button class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-blue-900 hover:scale-105 transition">
+Explore Events
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+
+<!-- ABOUT -->
+
+<!-- ========================= -->
+
+<section id="about" class="py-20 fade-in bg-gradient-to-b from-white to-blue-50">
+<div class="max-w-3xl mx-auto text-center px-6">
+
+<h2 class="text-3xl font-bold mb-12 text-blue-900">
+About ISTE
+</h2>
+
+<p class="text-gray-600 text-lg">
+The Indian Society for Technical Education (ISTE) is a national professional
+organization dedicated to advancing technical education and innovation among students.
+Our student chapter organizes workshops, hackathons, technical competitions,
+and collaborative projects that help students develop practical engineering skills
+and industry knowledge.
+</p>
+
+</div>
+
+</section>
+<div class="section-divider"></div>
+<!-- ========================= -->
+
+<!-- STATS -->
+
+<!-- ========================= -->
+
+<section class="bg-blue-900 text-white py-20">
+
+<div class="max-w-6xl mx-auto px-6 text-center">
+
+<h2 class="text-3xl font-bold mb-12">
+Our Impact
+</h2>
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-10">
+
+<div>
+<h3 id="members" class="text-5xl font-bold text-orange-400">0</h3>
+<p class="mt-2">Active Members</p>
+</div>
+
+<div>
+<h3 id="eventsCount" class="text-5xl font-bold text-orange-400">0</h3>
+<p class="mt-2">Technical Events</p>
+</div>
+
+<div>
+<h3 id="workshops" class="text-5xl font-bold text-orange-400">0</h3>
+<p class="mt-2">Workshops Conducted</p>
+</div>
+
+<div>
+<h3 id="hackathons" class="text-5xl font-bold text-orange-400">0</h3>
+<p class="mt-2">Hackathons</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+<div class="section-divider"></div>
+<!-- ========================= -->
+
+<!-- UPCOMING EVENTS -->
+
+<!-- ========================= -->
+
+<section class="py-24 bg-gray-100">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<h2 class="text-3xl font-bold text-blue-900 text-center mb-12">
+Upcoming Events
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-white rounded-lg shadow hover:shadow-xl transition p-6">
+<h3 class="text-xl font-semibold mb-2">AI Workshop</h3>
+<p class="text-gray-600 mb-4">Hands-on workshop introducing AI and ML.</p>
+<p class="text-sm text-gray-500 mb-4">📅 10 April 2026</p>
+
+<a href="https://forms.google.com" target="_blank">
+<button class="bg-blue-900 text-white px-5 py-2 rounded-lg hover:bg-blue-700 hover:scale-105 transition">
+Register
+</button>
+</a>
+</div>
+
+<div class="bg-white rounded-lg shadow hover:shadow-xl transition p-6">
+<h3 class="text-xl font-semibold mb-2">Hackathon 2026</h3>
+<p class="text-gray-600 mb-4">24-hour coding competition.</p>
+<p class="text-sm text-gray-500 mb-4">📅 25 April 2026</p>
+
+<a href="https://forms.google.com" target="_blank">
+<button class="bg-blue-900 text-white px-5 py-2 rounded-lg hover:bg-blue-700 hover:scale-105 transition">
+Register
+</button>
+</a>
+</div>
+
+<div class="bg-white rounded-lg shadow hover:shadow-xl transition p-6">
+<h3 class="text-xl font-semibold mb-2">Cybersecurity Seminar</h3>
+<p class="text-gray-600 mb-4">Industry expert session.</p>
+<p class="text-sm text-gray-500 mb-4">📅 5 May 2026</p>
+
+<a href="https://forms.google.com" target="_blank">
+<button class="bg-blue-900 text-white px-5 py-2 rounded-lg hover:bg-blue-700 hover:scale-105 transition">
+Register
+</button>
+</a>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- EVENTS -->
+<!-- ========================= -->
+
+<section id="events" class="py-20 fade-in">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<h2 class="text-3xl font-bold mb-12 text-blue-900 text-center">
+Our Events
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-white p-6 rounded-lg shadow hover:-translate-y-2 hover:shadow-xl transition">
+<h3 class="text-xl font-semibold mb-2">Hackathon</h3>
+<p class="text-gray-600">
+24-hour coding competition where students collaborate to build innovative solutions.
+</p>
+</div>
+
+<div class="bg-white p-6 rounded-lg shadow hover:-translate-y-2 hover:shadow-xl transition">
+<h3 class="text-xl font-semibold mb-2">AI Workshop</h3>
+<p class="text-gray-600">
+Hands-on workshop introducing students to Artificial Intelligence and Machine Learning.
+</p>
+</div>
+
+<div class="bg-white p-6 rounded-lg shadow hover:-translate-y-2 hover:shadow-xl transition">
+<h3 class="text-xl font-semibold mb-2">Tech Talk</h3>
+<p class="text-gray-600">
+Industry experts share insights about emerging technologies and career paths.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ========================= -->
+
+<!-- GALLERY -->
+
+<!-- ========================= -->
+
+<section id="gallery" class="bg-gray-200 py-20 fade-in">
+
+<div class="max-w-6xl mx-auto px-6 text-center">
+
+<h2 class="text-3xl font-bold mb-12 text-blue-900">
+Gallery
+</h2>
+
+<div class="grid md:grid-cols-3 sm:grid-cols-2 gap-6">
+
+<img src="https://picsum.photos/400/300" class="rounded-lg shadow hover:scale-105 transition cursor-pointer" onclick="openImage(this.src)">
+<img src="https://picsum.photos/401/300" class="rounded-lg shadow hover:scale-105 transition cursor-pointer" onclick="openImage(this.src)">
+<img src="https://picsum.photos/402/300" class="rounded-lg shadow hover:scale-105 transition cursor-pointer" onclick="openImage(this.src)">
+<img src="https://picsum.photos/403/300" class="rounded-lg shadow hover:scale-105 transition cursor-pointer" onclick="openImage(this.src)">
+<img src="https://picsum.photos/404/300" class="rounded-lg shadow hover:scale-105 transition cursor-pointer" onclick="openImage(this.src)">
+<img src="https://picsum.photos/405/300" class="rounded-lg shadow hover:scale-105 transition cursor-pointer" onclick="openImage(this.src)">
+
+</div>
+
+</div>
+
+</section>
+<!-- ========================= -->
+<!-- TEAM -->
+<!-- ========================= -->
+
+<section id="team" class="bg-gray-200 py-20 fade-in">
+
+<div class="max-w-6xl mx-auto text-center px-6">
+
+<h2 class="text-3xl font-bold mb-12 text-blue-900">
+Our Team
+</h2>
+
+<div class="grid md:grid-cols-4 sm:grid-cols-2 gap-8">
+
+<div class="bg-white p-6 rounded-lg shadow">
+<img src="https://via.placeholder.com/150" class="w-24 h-24 mx-auto rounded-full mb-4">
+<h3 class="font-semibold">Student Name</h3>
+<p class="text-gray-500 text-sm">President</p>
+</div>
+
+<div class="bg-white p-6 rounded-lg shadow">
+<img src="https://via.placeholder.com/150" class="w-24 h-24 mx-auto rounded-full mb-4">
+<h3 class="font-semibold">Student Name</h3>
+<p class="text-gray-500 text-sm">Vice President</p>
+</div>
+
+<div class="bg-white p-6 rounded-lg shadow">
+<img src="https://via.placeholder.com/150" class="w-24 h-24 mx-auto rounded-full mb-4">
+<h3 class="font-semibold">Student Name</h3>
+<p class="text-gray-500 text-sm">Technical Lead</p>
+</div>
+
+<div class="bg-white p-6 rounded-lg shadow">
+<img src="https://via.placeholder.com/150" class="w-24 h-24 mx-auto rounded-full mb-4">
+<h3 class="font-semibold">Student Name</h3>
+<p class="text-gray-500 text-sm">Event Coordinator</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+<div class="section-divider"></div>
+
+<!-- ========================= -->
+<!-- CONTACT -->
+<!-- ========================= -->
+
+<section id="contact" class="py-20 fade-in">
+
+<div class="max-w-4xl mx-auto text-center px-6">
+
+<h2 class="text-3xl font-bold mb-6 text-blue-900">
+Contact Us
+</h2>
+
+<p class="text-gray-600 mb-10">
+Interested in joining ISTE or collaborating with us? Send us a message!
+</p>
+
+<form class="grid md:grid-cols-2 gap-6">
+
+<input type="text" placeholder="Your Name"
+class="p-3 border rounded-lg w-full">
+
+<input type="email" placeholder="Your Email"
+class="p-3 border rounded-lg w-full">
+
+<textarea placeholder="Your Message"
+class="p-3 border rounded-lg md:col-span-2 h-32"></textarea>
+
+<button
+class="bg-blue-900 text-white py-3 rounded-lg hover:bg-blue-700 md:col-span-2">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</section>
+<div class="section-divider"></div>
+
+<!-- IMAGE POPUP -->
+
+<div id="imagePopup"
+class="fixed inset-0 bg-black bg-opacity-80 hidden items-center justify-center z-50"
+onclick="closeImage()">
+
+<img id="popupImage"
+class="max-w-[90%] max-h-[90%] rounded-lg shadow-lg">
+
+</div>
+
+<!-- ========================= -->
+
+<!-- FOOTER -->
+
+<!-- ========================= -->
+<footer class="bg-blue-900 text-white py-10">
+
+<div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8 text-center md:text-left">
+
+<!-- Club Info -->
+
+<div>
+<h3 class="text-xl font-bold mb-2">ISTE Student Chapter</h3>
+<p class="text-gray-300">
+Promoting innovation, technical skills, and collaboration among engineering students.
+</p>
+</div>
+
+<!-- Quick Links -->
+
+<div>
+<h3 class="text-lg font-semibold mb-2">Quick Links</h3>
+<ul class="space-y-2 text-gray-300">
+<li><a href="#about" class="hover:text-white">About</a></li>
+<li><a href="#events" class="hover:text-white">Events</a></li>
+<li><a href="#team" class="hover:text-white">Team</a></li>
+<li><a href="#contact" class="hover:text-white">Contact</a></li>
+</ul>
+</div>
+
+<!-- Social Media -->
+
+<div>
+<h3 class="text-lg font-semibold mb-2">Follow Us</h3>
+
+<div class="flex justify-center md:justify-start gap-4 mt-3">
+
+<a href="#" class="hover:text-orange-400">
+<i data-lucide="instagram"></i>
+</a>
+
+<a href="#" class="hover:text-orange-400">
+<i data-lucide="linkedin"></i>
+</a>
+
+<a href="#" class="hover:text-orange-400">
+<i data-lucide="youtube"></i>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="text-center text-gray-400 mt-8 text-sm">
+© 2026 ISTE Student Chapter | All Rights Reserved
+</div>
+
+</footer>
+
+<!-- ========================= -->
+
+<!-- JAVASCRIPT -->
+
+<!-- ========================= -->
+
+<script src="script.js"></script>
+
+<script>
+particlesJS("introParticles",{particles:{number:{value:40},size:{value:3},color:{value:"#60a5fa"},line_linked:{enable:true,distance:150,color:"#60a5fa",opacity:0.2},move:{speed:1}}});
+</script>
+
+<script>
+particlesJS("navParticles",{particles:{number:{value:20},size:{value:2},color:{value:"#93c5fd"},move:{speed:0.5},line_linked:{enable:false}}});
+</script>
+
+<script>
+particlesJS("particles-js",{particles:{number:{value:40},size:{value:3},color:{value:"#60a5fa"},line_linked:{enable:true,distance:150,color:"#60a5fa",opacity:0.2},move:{speed:1}}});
+</script>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>
